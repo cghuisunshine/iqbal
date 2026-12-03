@@ -1,0 +1,15 @@
+{
+  "identity": {
+    "size": 42004220,
+    "mtime_ns": 1796265774339808594,
+    "model": "whisper-large-v3"
+  },
+  "source": "003 - Iqbal.mp3",
+  "duration": 2621.300998,
+  "boundaries": [
+    0.0,
+    899.981066,
+    1800.490601,
+    2621.300998
+  ]
+}
